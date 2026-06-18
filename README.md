@@ -22,6 +22,12 @@ A full-stack RAG (Retrieval-Augmented Generation) application that lets you uplo
 
 ---
 
+## Snapshot
+
+<img width="1366" height="768" alt="dociq-ui" src="https://github.com/user-attachments/assets/571c54fc-732b-4f5a-a26a-3742a30d37ff" />
+
+---
+
 ## Architecture
 
 ```
